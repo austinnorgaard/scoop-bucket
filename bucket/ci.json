@@ -1,0 +1,14 @@
+{
+    "version": "0.2.1",
+    "description": "Version control, pull requests, checks and CI in one command (no git underneath)",
+    "homepage": "https://ci.austinnorgaard.com",
+    "license": "MIT",
+    "depends": "python",
+    "url": "https://ci.austinnorgaard.com/dl/ci-windows-0.2.1.zip",
+    "hash": "6126b2a038026248a3f3ad9ed4a2a236c947379264dd86a0d1e5b8c13fe146af",
+    "extract_dir": "ci",
+    "bin": "ci.exe",
+    "env_set": { "CI_UI_PYZ": "$dir\\ci-ui.pyz" },
+    "checkver": { "url": "https://ci.austinnorgaard.com/dl/latest.json", "jsonpath": "$.version" },
+    "autoupdate": { "url": "https://ci.austinnorgaard.com/dl/ci-windows-$version.zip" }
+}
